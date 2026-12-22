@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAGON: topology-aware multi-objective optimization</title>
+<link rel="canonical" href="https://bytthsyn-lab.github.io/tagon-topology-aware-multi-objective-optimization.html">
+<meta name="citation_title" content="A novel framework for multi-objective optimization integrating persistent homology and graph-based learning: TAGON">
+<meta name="citation_author" content="Yerlikaya, Mehmet Akif">
+<meta name="citation_author" content="Beytüt, Hüseyin">
+<meta name="citation_author_institution" content="Bitlis Eren University">
+<meta name="citation_author_orcid" content="https://orcid.org/0000-0001-8751-2225">
+<meta name="citation_author" content="Yiğid, Osman">
+<meta name="citation_author" content="Karabey, Ömer">
+<meta name="citation_author" content="Özbeyaz, Kerim">
+<meta name="citation_publication_date" content="2026/06/01">
+<meta name="citation_journal_title" content="Applied Soft Computing">
+<meta name="citation_publisher" content="Elsevier">
+<meta name="citation_volume" content="195">
+<meta name="citation_firstpage" content="114863">
+<meta name="citation_doi" content="10.1016/j.asoc.2026.114863">
+<meta name="citation_language" content="en">
+<meta name="citation_abstract_html_url" content="https://bytthsyn-lab.github.io/tagon-topology-aware-multi-objective-optimization.html">
+<meta name="citation_keywords" content="multi-objective optimization; Bayesian optimization; persistent homology; graph neural networks; knee-point detection; topological data analysis; surrogate-assisted optimization; Gaussian process regression; Pareto front; finite element analysis; Vo-CAP; severe plastic deformation; die design">
+<meta name="description" content="TAGON combines persistent homology, graph neural networks and Gaussian process surrogates; on a Vo-CAP die it beat NSGA-II with 69 FE simulations.">
+<meta name="keywords" content="multi-objective optimization, Bayesian optimization, persistent homology, graph neural networks, knee-point detection, topological data analysis, surrogate-assisted optimization, Gaussian process regression, Pareto front, finite element analysis, Vo-CAP, severe plastic deformation, die design">
+<meta name="DC.title" content="A novel framework for multi-objective optimization integrating persistent homology and graph-based learning: TAGON">
+<meta name="DC.creator" content="Yerlikaya, Mehmet Akif">
+<meta name="DC.creator" content="Beytüt, Hüseyin">
+<meta name="DC.creator" content="Yiğid, Osman">
+<meta name="DC.creator" content="Karabey, Ömer">
+<meta name="DC.creator" content="Özbeyaz, Kerim">
+<meta name="DC.date" content="2026-06-01">
+<meta name="DC.identifier" content="doi:10.1016/j.asoc.2026.114863">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "A novel framework for multi-objective optimization integrating persistent homology and graph-based learning: TAGON", "name": "A novel framework for multi-objective optimization integrating persistent homology and graph-based learning: TAGON", "author": [{"@type": "Person", "name": "Mehmet Akif Yerlikaya"}, {"@type": "Person", "name": "Hüseyin Beytüt", "givenName": "Hüseyin", "familyName": "Beytüt", "alternateName": ["Huseyin Beytut", "H. Beytüt", "H. Beytut"], "affiliation": {"@type": "CollegeOrUniversity", "name": "Bitlis Eren University"}, "url": "https://bytthsyn-lab.github.io/", "sameAs": ["https://orcid.org/0000-0001-8751-2225", "https://scholar.google.com/citations?user=a9ypWW4AAAAJ"], "email": "hbeytut@beu.edu.tr", "jobTitle": "Assistant Professor", "knowsAbout": ["crashworthiness", "thin-walled structures", "energy absorption", "lattice structures", "shape memory alloys", "oblique impact", "finite element analysis", "LS-DYNA", "severe plastic deformation", "equal channel angular pressing", "Vo-CAP", "multi-objective optimization", "multi-criteria decision making", "electric vehicle battery enclosures"]}, {"@type": "Person", "name": "Osman Yiğid"}, {"@type": "Person", "name": "Ömer Karabey"}, {"@type": "Person", "name": "Kerim Özbeyaz"}], "datePublished": "2026-06-01", "isPartOf": {"@type": "PublicationVolume", "volumeNumber": "195", "isPartOf": {"@type": "Periodical", "name": "Applied Soft Computing"}}, "publisher": {"@type": "Organization", "name": "Elsevier"}, "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1016/j.asoc.2026.114863"}, "sameAs": "https://doi.org/10.1016/j.asoc.2026.114863", "url": "https://bytthsyn-lab.github.io/tagon-topology-aware-multi-objective-optimization.html", "abstract": "Multi-objective optimization in data-scarce engineering settings requires algorithms that can balance efficiency, structural awareness, and interpretability. This study introduces TAGON (Topology-Aware Graph-based Optimization Network), a novel framework that integrates persistent homology (PH), graph neural networks (GNNs), and Gaussian process regression (GPR) into a unified surrogate-assisted optimization strategy. Unlike conventional methods that rely on scalarization or hypervolume heuristics, TAGON explicitly extracts structural motifs from Pareto fronts using PH, identifies knee regions as decision-relevant trade-offs, and encodes this information through a motif-aware GNN. The resulting acquisition function is not an ad hoc weighted sum but a principled convex combination of scale-normalized terms knee proximity, motif saliency, and predictive variance with multi-knee aggregation via log-sum-exp. This design ensures both theoretical guarantees, including stability of PH-based knee localization and bounded convergence of acquisition maximization, and practical robustness. To evaluate its effectiveness, TAGON was validated in two complementary domains. On the synthetic benchmark KNO2, which contains multiple knee regions, TAGON achieved superior Pareto coverage and IGD+ compared to established baselines such as ParEGO and TSEMO. In an engineering case study on the geometric optimization of a Vortex Equal-Channel Angular Pressing (Vo-CAP) die, TAGON required only 69 finite element simulations to outperform NSGA-II and Taguchi-GRA, delivering 11% higher effective strain, 4% lower press load, and a normalized hypervolume of 1.07. These results confirm TAGON’s dual strength: robustness in knee-sensitive synthetic problems and efficiency in computationally expensive real-world applications. The framework thus represents a promising contribution to soft computing for multi-objective design and optimization.", "keywords": ["multi-objective optimization", "Bayesian optimization", "persistent homology", "graph neural networks", "knee-point detection", "topological data analysis", "surrogate-assisted optimization", "Gaussian process regression", "Pareto front", "finite element analysis", "Vo-CAP", "severe plastic deformation", "die design"], "inLanguage": "en"}</script>
+
+<style>body{font-family:Georgia,'Times New Roman',serif;max-width:52rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#222}
+h1{font-size:1.6rem;margin-bottom:.2rem}h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid #ddd}
+a{color:#1a4d8f}.meta{color:#555}pre{background:#f5f5f5;padding:.8rem;overflow-x:auto;font-size:.85rem}
+li{margin-bottom:.4rem}footer{margin-top:3rem;color:#777;font-size:.85rem}</style></head>
+<body>
+<p><a href="index.html">Hüseyin Beytüt</a></p>
+<article>
+<h1>A novel framework for multi-objective optimization integrating persistent homology and graph-based learning: TAGON</h1>
+<p class="meta">Mehmet Akif Yerlikaya, Hüseyin Beytüt, Osman Yiğid, Ömer Karabey, Kerim Özbeyaz<br><em>Applied Soft Computing 195, 114863 (2026)</em><br>DOI: <a href="https://doi.org/10.1016/j.asoc.2026.114863">10.1016/j.asoc.2026.114863</a></p>
+<p>Published version: <a href="https://doi.org/10.1016/j.asoc.2026.114863">https://doi.org/10.1016/j.asoc.2026.114863</a></p>
+<h2>Abstract</h2>
+<p>Multi-objective optimization in data-scarce engineering settings requires algorithms that can balance efficiency, structural awareness, and interpretability. This study introduces TAGON (Topology-Aware Graph-based Optimization Network), a novel framework that integrates persistent homology (PH), graph neural networks (GNNs), and Gaussian process regression (GPR) into a unified surrogate-assisted optimization strategy. Unlike conventional methods that rely on scalarization or hypervolume heuristics, TAGON explicitly extracts structural motifs from Pareto fronts using PH, identifies knee regions as decision-relevant trade-offs, and encodes this information through a motif-aware GNN. The resulting acquisition function is not an ad hoc weighted sum but a principled convex combination of scale-normalized terms knee proximity, motif saliency, and predictive variance with multi-knee aggregation via log-sum-exp. This design ensures both theoretical guarantees, including stability of PH-based knee localization and bounded convergence of acquisition maximization, and practical robustness. To evaluate its effectiveness, TAGON was validated in two complementary domains. On the synthetic benchmark KNO2, which contains multiple knee regions, TAGON achieved superior Pareto coverage and IGD+ compared to established baselines such as ParEGO and TSEMO. In an engineering case study on the geometric optimization of a Vortex Equal-Channel Angular Pressing (Vo-CAP) die, TAGON required only 69 finite element simulations to outperform NSGA-II and Taguchi-GRA, delivering 11% higher effective strain, 4% lower press load, and a normalized hypervolume of 1.07. These results confirm TAGON’s dual strength: robustness in knee-sensitive synthetic problems and efficiency in computationally expensive real-world applications. The framework thus represents a promising contribution to soft computing for multi-objective design and optimization.</p>
+
+
+<h2>Keywords</h2>
+<p>multi-objective optimization, Bayesian optimization, persistent homology, graph neural networks, knee-point detection, topological data analysis, surrogate-assisted optimization, Gaussian process regression, Pareto front, finite element analysis, Vo-CAP, severe plastic deformation, die design</p>
+<h2>How to cite</h2>
+<p>Yerlikaya MA, Beytüt H, Yiğid O, Karabey Ö, Özbeyaz K. A novel framework for multi-objective optimization integrating persistent homology and graph-based learning: TAGON. Applied Soft Computing. 2026;195:114863. https://doi.org/10.1016/j.asoc.2026.114863</p>
+<pre>@article{Yerlikaya2026tagon,
+  author  = {Yerlikaya, Mehmet Akif and Beyt{\&quot;u}t, H{\&quot;u}seyin and Yi{\u g}id, Osman and Karabey, {\&quot;O}mer and {\&quot;O}zbeyaz, Kerim},
+  title   = {A novel framework for multi-objective optimization integrating persistent homology and graph-based learning: TAGON},
+  journal = {Applied Soft Computing},
+  volume  = {195},
+  pages   = {114863},
+  year    = {2026},
+  doi     = {10.1016/j.asoc.2026.114863}
+}</pre>
+</article>
+<footer>Last updated 2026-12-22.</footer>
+</body></html>
