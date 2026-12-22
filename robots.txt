@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bytthsyn-lab.github.io/sitemap.xml

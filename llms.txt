@@ -1,0 +1,14 @@
+# Hüseyin Beytüt
+
+> Hüseyin Beytüt (Department of Mechanical Engineering, Bitlis Eren University, Bitlis, Türkiye) works on crashworthiness and energy absorption of thin-walled structures: lattice-filled crash boxes, oblique loading of thin-walled tubes, and superelastic NiTi reusable impact absorbers.
+
+## Single-author journal articles
+
+- [Mass-budget-controlled assessment of lattice-filled crash boxes under axial and oblique impact](https://bytthsyn-lab.github.io/lattice-filled-crash-boxes-mass-budget.html): Mechanics Research Communications 158, 104862 (2026), doi:10.1016/j.mechrescom.2026.104862. Lattice placed in the crash boxes returns 31.3 J/g against 3.2 J/g in the bumper beam, because the crash boxes carry 89.7–94.4% of the internal energy.
+- [Folding efficiency of thin-walled tubes under oblique loading and the angle dependence of its mechanism ceiling](https://bytthsyn-lab.github.io/oblique-loading-thin-walled-tubes-folding-efficiency.html): Mechanics Based Design of Structures and Machines 54, 2769146 (2026), doi:10.1080/15397734.2026.2769146. The transition from progressive folding to global bending follows the friction angle of the platen contact (16.7° for a friction coefficient of 0.30), not a fixed load angle.
+- [Superelastic NiTi multi-cell tubes as reusable impact absorbers: reusability map and closed-form sizing](https://bytthsyn-lab.github.io/superelastic-niti-multi-cell-tubes-reusable-absorbers.html): Smart Materials and Structures 35, 125023 (2026), doi:10.1088/1361-665X/aeca8a. All 20 sections return to their length after a stroke of 4% of the length; this is taken as the design stroke for repeated impacts.
+
+## Profiles
+
+- [ORCID](https://orcid.org/0000-0001-8751-2225)
+- [Google Scholar](https://scholar.google.com/citations?user=a9ypWW4AAAAJ)
